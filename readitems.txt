@@ -1,0 +1,7 @@
+1	Customer	Ali	Qwe123
+2	Customer	Ahmed	Uwx124
+3	Customer	Arsalan	Quu111
+1	Item	AppleJuice	Grocery	20	22-15-19	Large
+2	Item	Bowl	Crockery	25	Ceramic	White
+3	Item	WheatBiscuit	Grocery	15	20-11-19	Medium
+4	Item	Panadol	Medicine	5	26-11-19	20mg
